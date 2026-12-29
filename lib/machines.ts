@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import type { Machine } from "@/data/machines";
+import { machines, type Machine } from "@/data/machines";
 
 const machinesDirectory = path.join(
   process.cwd(),
@@ -59,6 +59,12 @@ export function getMachines(): Machine[] {
       );
 
       const { data } = matter(fileContent);
+
+      if (!data.id || String(data.id).trim() === "") {
+  throw new Error(
+    `Maszyna "${data.name ?? file}" nie ma ustawionego ID.`
+  );
+}
 
       /*
        * ==========================================
@@ -176,8 +182,8 @@ export function getMachines(): Machine[] {
         ...data,
 
         // ID pochodzi z nazwy pliku
-        id: path.basename(file, ".md"),
-
+        id: String(data.id),
+        
         parameters,
 
         additionalParameters,
@@ -185,6 +191,19 @@ export function getMachines(): Machine[] {
         advantages,
       } as Machine;
     });
+    // Sprawdzenie, czy dwa pliki nie mają tego samego ID
+const ids = new Set<string>();
+
+for (const machine of machines) {
+  if (ids.has(machine.id)) {
+    throw new Error(
+      `Duplikat ID "${machine.id}". Więcej niż jedna maszyna ma to samo ID.`
+    );
+  }
+
+  ids.add(machine.id);
+}
+
 }
 
 export function getMachineById(

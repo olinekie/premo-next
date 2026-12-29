@@ -2,7 +2,6 @@ export type Machine = {
   id: string;
   name: string;
   price: number;
-  location: string;
   image: string;
   description: string;
 
@@ -25,7 +24,6 @@ export const machines: Machine[] = [
     id: "tur-50",
     name: "Tokarka TUR 50",
     price: 15000,
-    location: "Warszawa",
 
     image: "/machines/tur-50/1.jpg",
 

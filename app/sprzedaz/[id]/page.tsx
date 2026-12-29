@@ -56,7 +56,7 @@ export default async function MachinePage({
             </p>
 
             <p className="machine-page-location">
-              {machine.location}
+              {machine.id}
             </p>
 
             <div className="machine-description">

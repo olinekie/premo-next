@@ -16,7 +16,7 @@ collections:
     extension: "md"
     format: "frontmatter"
     slug: "{{slug}}"
-    identifier_field: "name"
+    identifier_field: "id"
 
     fields:
       - label: "Nazwa"
@@ -28,9 +28,10 @@ collections:
         widget: "number"
         value_type: "int"
 
-      - label: "Lokalizacja"
-        name: "location"
+      - label: "ID"
+        name: "id"
         widget: "string"
+        required: true
 
       - label: "Zdjęcie główne"
         name: "image"

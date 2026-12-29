@@ -29,24 +29,24 @@ export default function Offer() {
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
 
         <Image
-          src="/tokarka1.jpg"
-          alt="Tokarka po remoncie"
+          src="/gitara.jpg"
+          alt="Gitara tokarki"
           width={500}
           height={650}
           className="w-full h-auto object-cover border-8 border-white shadow-xl rotate-3 transition-all duration-300 hover:scale-105 hover:rotate-0 hover:z-50"
         />
 
         <Image
-          src="/tokarka1.jpg"
-          alt="Tokarka po remoncie"
+          src="/loze.jpg"
+          alt="Łoże tokarki"
           width={500}
           height={650}
           className="w-full h-auto object-cover border-8 border-white shadow-xl -rotate-2 transition-all duration-300 hover:scale-105 hover:rotate-0 hover:z-50"
         />
 
         <Image
-          src="/tokarka1.jpg"
-          alt="Tokarka po remoncie"
+          src="/toczenie.jpg"
+          alt="Toczenie wałka"
           width={500}
           height={650}
           className="w-full h-auto object-cover border-8 border-white shadow-xl rotate-2 transition-all duration-300 hover:scale-105 hover:rotate-0 hover:z-50"
