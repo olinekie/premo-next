@@ -55,7 +55,7 @@ export default async function MachinePage({
               {machine.price.toLocaleString("pl-PL")} zł netto
             </p>
 
-            <p className="machine-page-location">
+            <p className="machine-id">
               {machine.id}
             </p>
 

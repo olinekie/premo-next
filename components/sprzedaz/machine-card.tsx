@@ -31,8 +31,8 @@ export default function MachineCard({
             {machine.price.toLocaleString("pl-PL")} zł netto
           </p>
 
-          <p className="machine-card-location">
-            {machine.location}
+          <p className="machine-id">
+            {machine.id}
           </p>
 
           <p className="machine-card-description">
