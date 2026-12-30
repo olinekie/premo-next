@@ -11,6 +11,9 @@ collections:
     label: "Maszyny"
     label_singular: "Maszyna"
     folder: "content/machines"
+    path: "{{id}}/index"
+    media_folder: "/public/machines/{{id}}"
+    public_folder: "/machines/{{id}}"
     create: true
     extension: "md"
     format: "frontmatter"
