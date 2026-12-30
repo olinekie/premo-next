@@ -4,20 +4,46 @@ html {
   scroll-behavior: smooth;
 }
 
+
+:root {
+  --premo-red: #E31B1B;
+  --premo-red-dark: #B91515;
+  --premo-burgundy: #A10F24;
+  --premo-burgundy-dark: #650D1B;
+  --premo-black: #171717;
+  --premo-graphite: #252525;
+  --premo-gray: #666666;
+  --premo-gray-light: #DADADA;
+  --premo-background: #F3F3F3;
+  --premo-white: #FFFFFF;
+}
+
 body {
-  background: #efefef;
+  background: var(--premo-background);
+  color: var(--premo-black);
+}
+
+::selection {
+  background: var(--premo-burgundy);
+  color: var(--premo-white);
 }
 
 .btn-red {
-  @apply bg-red-600
-  text-white
-  uppercase
-  px-10
-  py-4
-  font-bold
-  hover:bg-red-700
-  transition;
+  background: var(--premo-red);
+  color: var(--premo-white);
+  border: 1px solid var(--premo-red);
+  border-radius: 3px;
+  padding: 14px 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
+
+.btn-red:hover {
+  background: var(--premo-burgundy);
+  border-color: var(--premo-burgundy);
+}
+
 
 .section-title {
   @apply text-5xl
